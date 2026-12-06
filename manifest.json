@@ -1,0 +1,19 @@
+{
+  "background_color": "#ffffff",
+  "dir": "auto",
+  "display": "standalone",
+  "name": "Jump Up",
+  "orientation": "portrait",
+  "scope": "./",
+  "short_name": "Jump Up",
+  "start_url": "./",
+  "theme_color": "#ff0000",
+  "id": "jump-up",
+  "description": "Seu treino, seu salto, sua evolução!.",
+  "lang": "pt",
+  "categories": [
+    "fitness",
+    "health",
+    "sports"
+  ]
+}
